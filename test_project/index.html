@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Java Script</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/core.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="header">
+        <div class="container">
+            <div class="inner_header">
+                <a href="index.html">
+                    <div class="logotype">
+                        <h2>AnimeWorld</h2>
+                    </div>
+                </a>
+                <ul class="menu">
+                    <li class="menu_link">
+                        <a href="pages/home_works.html">Browse Anime</a>
+                    </li>
+                    <li class="menu_link">
+                        <a href="pages/lessons.html">My list</a>
+                    </li>
+                    <li class="menu_link">
+                        <a href="pages/monster.html" target="_blank">pley</a>
+                    </li>
+                </ul>
+                <button class="btn" id="btn-get"></button>
+            </div>
+        </div>
+    </div>
+
+    <div class="main_block">
+        <div class="container">
+                <section>
+                     <div class="hero">
+                        <iframe class="absolute top-0 left-0 w-full h-full scale-125 pointer-events-none" 
+                        src="https://www.youtube.com/embed/zQGQLEE1nQs?autoplay=1&mute=1&controls=0&modestbranding=1&loop=1&playlist=zQGQLEE1nQs" class="video" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+                        <div class="overlay"></div>
+
+                      <div class="content">
+                      <h1>Your Anime Tracker 
+                        <strong id="js-color"> Anism.moe</strong> 
+                       </h1>
+                      <p>Смотри, играй и открывай новых персонажей</p>
+                     <button class="btnSee">Смотреть сейчас</button>
+
+                      <div class="colors-buttons">
+                    <button class="btn btn-color"></button>
+                    <button class="btn btn-color"></button>
+                    <button class="btn btn-color"></button>
+                    <button class="btn btn-color"></button>
+                </div>
+                </div>
+                    </div>
+                </section>
+        </div>
+    </div>
+
+
+    
+
+    
+
+
+    <div class="footer">
+        <div class="container">
+            <a href="" target="_blank">
+                <div class="inner_footer">
+                    <h2>Made by Somebody</h2>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="modal">
+    <div class="modal_dialog">
+        <div class="modal_content">
+            <form action="#">
+                <div class="modal_close">&#10006;</div>
+                <div class="modal_title">Мы свяжемся с вами как можно быстрее!</div>
+                <label>
+                    <input
+                        required
+                        placeholder="Ваше имя"
+                        name="name"
+                        type="text"
+                        class="modal_input"
+                    >
+                </label>
+                <label>
+                    <input
+                        required
+                        placeholder="Ваш номер телефона"
+                        name="phone"
+                        type="text"
+                        class="modal_input"
+                    >
+                </label>
+                <button class="btn btn_dark btn_min">Перезвонить мне</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+</body>
+<script src="js/main.js"></script>
+<script src="js/modal.js"></script>
+</html>
+
